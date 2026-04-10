@@ -1,0 +1,8 @@
+interface:
+  display_name: "对抗式代码迭代"
+  short_description: "代码先生成再挑错再修复并完成验证的高质量交付工作流"
+  brand_color: "#C15A2C"
+  default_prompt: "请使用 $adversarial-code-loop，以生成、挑错、修复、验证的循环完成这个编码任务，并明确说明剩余风险。"
+
+policy:
+  allow_implicit_invocation: true

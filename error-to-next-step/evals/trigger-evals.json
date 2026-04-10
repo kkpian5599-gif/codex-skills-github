@@ -1,0 +1,34 @@
+[
+  {
+    "query": "报错后别停，把这个失败变成下一步动作继续做。",
+    "should_trigger": true
+  },
+  {
+    "query": "keep going after this command failure, but do not just retry blindly",
+    "should_trigger": true
+  },
+  {
+    "query": "这个 build error 你先分类一下，再告诉我下一步最该做什么",
+    "should_trigger": true
+  },
+  {
+    "query": "the migration failed again; tell me what the error changed about your plan",
+    "should_trigger": true
+  },
+  {
+    "query": "what does this stack trace mean in general?",
+    "should_trigger": false
+  },
+  {
+    "query": "写一个会故意抛错的 Node.js 示例程序",
+    "should_trigger": false
+  },
+  {
+    "query": "给我列一个调试 checklist，不需要结合当前失败",
+    "should_trigger": false
+  },
+  {
+    "query": "explain HTTP 500 errors to a beginner",
+    "should_trigger": false
+  }
+]

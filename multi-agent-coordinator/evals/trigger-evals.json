@@ -1,0 +1,34 @@
+[
+  {
+    "query": "多代理协作怎么拆，分工别打架，还要明确谁改哪些文件",
+    "should_trigger": true
+  },
+  {
+    "query": "plan parallel agent work for this repo without duplicated effort or merge conflicts",
+    "should_trigger": true
+  },
+  {
+    "query": "我想开几个子代理并行做，但先定义 ownership 和 sync points",
+    "should_trigger": true
+  },
+  {
+    "query": "should I use one coordinator and a few bounded workers here?",
+    "should_trigger": true
+  },
+  {
+    "query": "帮我详细分析这个文件",
+    "should_trigger": false
+  },
+  {
+    "query": "make this single bug fix more thorough",
+    "should_trigger": false
+  },
+  {
+    "query": "what is a distributed system in simple terms",
+    "should_trigger": false
+  },
+  {
+    "query": "spawn a lot of workers for fun and see what happens",
+    "should_trigger": false
+  }
+]

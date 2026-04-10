@@ -1,0 +1,29 @@
+{
+  "skill_name": "error-to-next-step",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "pytest 挂了，别只是报结果。把错误变成下一步动作，继续推进。",
+      "expected_output": "The response should extract useful failure signal, classify it, and choose a bounded next action.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "npm run build failed after the TypeScript step. I need you to debug it without getting stuck in retry loops.",
+      "expected_output": "The response should avoid blind retries and translate the build error into a concrete next move.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "这个脚本报 access denied。先判断它是权限问题、路径问题还是别的，再决定怎么办。",
+      "expected_output": "The response should classify the failure before selecting a retry, patch, or escalation path.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "The migration command failed twice already. I want the next reply to tell me what changed in your understanding and what the next safest step is.",
+      "expected_output": "The response should show learning from repeated failure rather than repeating the same attempt.",
+      "files": []
+    }
+  ]
+}

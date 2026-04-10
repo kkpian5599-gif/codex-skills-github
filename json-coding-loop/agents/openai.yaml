@@ -1,0 +1,4 @@
+interface:
+  display_name: "JSON Coding Loop"
+  short_description: "Run a planner-builder-reviewer coding loop directly in Codex, or scaffold JSON/SQLite state only when needed."
+  default_prompt: "Use $json-coding-loop to run a planner -> builder -> reviewer coding loop in this workspace. Stay inside Codex by default, and only create JSON or SQLite workflow files if persistence or reuse is needed."

@@ -1,0 +1,34 @@
+[
+  {
+    "query": "先设计运行时再设计功能，帮我搭一个最小 agent runtime 骨架",
+    "should_trigger": true
+  },
+  {
+    "query": "what's the minimal runtime I need first for a tool-using AI assistant",
+    "should_trigger": true
+  },
+  {
+    "query": "别一上来堆功能，先帮我想 session、turn loop 和 tool protocol",
+    "should_trigger": true
+  },
+  {
+    "query": "should I add plugins now, or do I need to unify my runtime first?",
+    "should_trigger": true
+  },
+  {
+    "query": "帮我写一个可以读取文件的 Python 脚本",
+    "should_trigger": false
+  },
+  {
+    "query": "list some cool features for an AI coding product",
+    "should_trigger": false
+  },
+  {
+    "query": "实现一个新的 MCP 工具适配器，不用聊架构",
+    "should_trigger": false
+  },
+  {
+    "query": "what is an event loop in programming?",
+    "should_trigger": false
+  }
+]

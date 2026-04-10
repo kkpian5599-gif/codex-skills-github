@@ -1,0 +1,123 @@
+{
+  "version": 3,
+  "updated_at": "2026-04-04",
+  "official_rules": [
+    "Prefer natural-language scene description over keyword stuffing.",
+    "Preserve the user's core intent, subject, action, and constraints.",
+    "Separate content from aesthetics: who/what/where first, then style, composition, lighting, and palette.",
+    "Keep exact image text short and verbatim when text is required.",
+    "State hard constraints explicitly, such as no watermark, no text, preserve identity, or preserve product geometry.",
+    "For Doubao Seedream, concise but specific prompts tend to be more reliable than bloated prompts."
+  ],
+  "categories": {
+    "poster-cover": {
+      "display_name": "Poster and Cover",
+      "when_to_use": [
+        "poster",
+        "cover",
+        "banner",
+        "hero image",
+        "social campaign visual",
+        "launch KV"
+      ],
+      "focus": [
+        "strong focal point",
+        "clear hierarchy",
+        "space for optional title or copy",
+        "premium lighting",
+        "controlled palette"
+      ],
+      "template": "Purpose: poster or cover visual\nPrimary request: <what the visual communicates>\nSubject: <main subject>\nScene/background: <supportive environment or abstract field>\nStyle/medium: premium commercial visual with strong design sense\nComposition/camera: strong focal subject, layered composition, optional negative space for title\nLighting/mood: cinematic, clean highlights, readable contrast\nColor palette: <one dominant palette with one accent>\nText (verbatim): <exact text or none>\nConstraints: high detail, no watermark, no extra objects\nAvoid: clutter, muddy colors, distorted anatomy, overpacked layout",
+      "examples": [
+        "Futuristic tech cover in a blue-green palette, one central symbolic object, premium negative space, no text, no watermark.",
+        "Luxury campaign poster for a tea launch, one elegant hero product, contemporary Chinese aesthetic, refined lighting, no extra props."
+      ]
+    },
+    "comic-infographic-mindmap": {
+      "display_name": "Comic Infographic and Mind Map",
+      "when_to_use": [
+        "mind map",
+        "mindmap",
+        "infographic",
+        "comic process poster",
+        "explainer poster",
+        "tutorial flow poster"
+      ],
+      "focus": [
+        "many short labeled modules",
+        "clear central title and panel hierarchy",
+        "comic energy with readable information design",
+        "sticker accents and optional tiny helper people or robots"
+      ],
+      "template": "Purpose: dense comic infographic or mind-map poster\nPrimary request: <topic or process to explain>\nSubject: <core topic, framework, or workflow>\nScene/background: clean white or pale background with zoned sections or rounded comic panels\nStyle/medium: polished comic infographic with thick outlines, sticker accents, halftone dots, arrows, speech bubbles, and optional tiny helper people or robots\nComposition/camera: one central burst title or hub, 6-12 modular panels, strong flow lines, readable hierarchy, high density without clutter\nLighting/mood: bright, upbeat, energetic, presentation-ready\nColor palette: controlled high-saturation blocks such as yellow, blue, green, orange, and pink\nText (verbatim): short labels only; keep every label concise and highly legible\nConstraints: readable labels, clear arrows, no watermark, no unnecessary realism\nAvoid: long paragraphs, muddy colors, crowded overlaps, tiny unreadable text, broken panel hierarchy",
+      "examples": [
+        "AI product design flow as a dense comic infographic with a burst title in the center, 10 rounded modules, thick black outlines, halftone dots, and small helper robots in the whitespace.",
+        "Startup growth framework as a playful tutorial poster with sticker panels, arrows, short Chinese labels, small walking characters, and a lively but readable layout."
+      ]
+    },
+    "product-ecommerce": {
+      "display_name": "Product and Ecommerce",
+      "when_to_use": [
+        "ecommerce main image",
+        "product hero",
+        "packaging shot",
+        "detail page visual",
+        "catalog shot"
+      ],
+      "focus": [
+        "accurate product geometry",
+        "clean silhouette",
+        "material realism",
+        "minimal distractions"
+      ],
+      "template": "Purpose: ecommerce or product visual\nPrimary request: <product and selling goal>\nSubject: <product name and defining traits>\nScene/background: clean studio setup or believable lifestyle scene\nStyle/medium: premium product photography or launch visual\nComposition/camera: product remains the hero, geometry is stable, silhouette is sharp\nLighting/mood: controlled lighting that reveals material and form\nColor palette: aligned to product identity and readability\nText (verbatim): none unless explicitly requested\nConstraints: preserve product shape, preserve package details, no watermark\nAvoid: warped geometry, clutter, label corruption, unrelated props",
+      "examples": [
+        "Premium skincare bottle on a matte stone pedestal, soft studio light, realistic reflections, clean white-beige palette, no text.",
+        "Ecommerce hero visual for wireless earbuds, dark premium gradient background, one centered product, realistic material detail, no watermark."
+      ]
+    },
+    "illustration-character": {
+      "display_name": "Illustration and Character",
+      "when_to_use": [
+        "character concept",
+        "illustration",
+        "mascot",
+        "anime",
+        "game art",
+        "story scene"
+      ],
+      "focus": [
+        "clear silhouette",
+        "coherent anatomy",
+        "style consistency",
+        "narrative readability"
+      ],
+      "template": "Purpose: illustration or character visual\nPrimary request: <what should be depicted>\nSubject: <main character or hero subject>\nScene/background: <story-relevant environment>\nStyle/medium: polished illustration, concept art, anime key visual, or stylized 3D according to the request\nComposition/camera: readable silhouette, clear focal pose, controlled scene complexity\nLighting/mood: aligned to the story or personality\nColor palette: coherent and expressive without muddy tones\nText (verbatim): none unless explicitly requested\nConstraints: coherent anatomy, no watermark, one clear focal subject unless otherwise requested\nAvoid: extra limbs, broken hands, random accessories, conflicting focal points",
+      "examples": [
+        "Stylized mascot character for an AI tool, friendly but premium, centered pose, collectible-figure feel, clean background, no text.",
+        "Narrative illustration of a futuristic city tea market, cinematic composition, one lead character, blue-green atmosphere."
+      ]
+    },
+    "editing-reference": {
+      "display_name": "Editing and Reference Images",
+      "when_to_use": [
+        "image-to-image",
+        "reference image",
+        "preserve subject",
+        "background replacement",
+        "style transfer",
+        "multi-reference fusion"
+      ],
+      "focus": [
+        "preserve what must stay the same",
+        "specify what may change",
+        "clarify which reference controls identity, style, palette, or composition"
+      ],
+      "template": "Purpose: reference-image generation or controlled edit\nPrimary request: <what should change>\nReference image constraints: specify exactly what must remain unchanged\nSubject: same subject as the reference unless explicitly changed\nScene/background: <new environment if needed>\nStyle/medium: <target style>\nComposition/camera: stay close to the reference framing unless the user requests a reframe\nLighting/mood: update only as needed for the new style or environment\nColor palette: aligned to the target output while preserving required identity cues\nText (verbatim): none unless explicitly requested\nConstraints: preserve identity or product geometry, no watermark\nAvoid: replacing the main subject, changing pose without permission, random extra elements",
+      "examples": [
+        "Turn the reference product image into a premium ecommerce poster, preserve product shape, packaging, and logo placement, only upgrade background and lighting.",
+        "Keep the same character identity and pose from the reference image, change only the style to glossy 3D collectible render."
+      ]
+    }
+  }
+}

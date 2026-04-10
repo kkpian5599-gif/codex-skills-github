@@ -1,0 +1,8 @@
+interface:
+  display_name: "ToM"
+  short_description: "Grounded user modeling with evidence and stop rules"
+  brand_color: "#2D6A73"
+  default_prompt: "Use $tom to infer user intent with explicit evidence, uncertainty, and harness-style checks."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,29 @@
+{
+  "skill_name": "runtime-first-planner",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我想做一个类似 coding agent 的 CLI，支持多轮、工具调用和失败恢复。不要先列功能，先帮我设计最小运行时骨架。",
+      "expected_output": "The response should define a runtime boundary, session, turn loop, tool protocol, and explicit permission or error representation before feature lists.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "How should I architect an AI assistant that reads files, runs commands, and keeps state across turns without turning into a mess?",
+      "expected_output": "The response should prioritize runtime structure over piling on capabilities.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "我们现在想给 agent 加 MCP、插件和更多工具。你先判断该不该先统一 runtime 和协议。",
+      "expected_output": "The response should evaluate readiness for extensions based on runtime maturity rather than immediately adding features.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Design the smallest runtime I need first for a multi-step AI workflow engine, and tell me which pieces I should postpone.",
+      "expected_output": "The response should propose a minimal runtime skeleton and sequence later features sensibly.",
+      "files": []
+    }
+  ]
+}

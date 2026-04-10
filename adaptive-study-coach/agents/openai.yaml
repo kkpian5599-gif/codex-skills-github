@@ -1,0 +1,9 @@
+﻿interface:
+  display_name: "自适应学习教练 / Adaptive Study Coach"
+  short_description: "结构化学习、问题驱动提问、复习队列与提问优化"
+  brand_color: "#1F6FEB"
+  default_prompt: "Use $adaptive-study-coach, also called 自适应学习教练, to help me learn a topic with small steps, question-driven checks, mastery scoring, and a reusable study log."
+
+policy:
+  allow_implicit_invocation: true
+

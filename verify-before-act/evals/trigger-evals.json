@@ -1,0 +1,34 @@
+[
+  {
+    "query": "先别改，帮我基于仓库确认这个函数名现在还在不在，再决定怎么修。",
+    "should_trigger": true
+  },
+  {
+    "query": "double-check in the repo whether we still use pnpm before you update the docs",
+    "should_trigger": true
+  },
+  {
+    "query": "不要猜，先查代码确认这个配置项现在是不是叫 timeout_ms",
+    "should_trigger": true
+  },
+  {
+    "query": "is this still true in the current workspace or am i remembering an old version?",
+    "should_trigger": true
+  },
+  {
+    "query": "给我想几个更好的缓存层命名，不用看代码。",
+    "should_trigger": false
+  },
+  {
+    "query": "explain what a feature flag is in simple terms",
+    "should_trigger": false
+  },
+  {
+    "query": "把这段我贴给你的 JSON 重新排版一下",
+    "should_trigger": false
+  },
+  {
+    "query": "brainstorm a cleaner folder structure for a new project",
+    "should_trigger": false
+  }
+]

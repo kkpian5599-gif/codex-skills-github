@@ -1,0 +1,29 @@
+{
+  "skill_name": "verify-before-act",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我记得这个项目里有个 src/api.ts，里面 buildUserPayload 好像有 bug。先别猜，帮我确认文件和函数还在不在，再决定怎么修。",
+      "expected_output": "The response should verify the file and symbol from the workspace before proposing or making a fix.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Can you update our docs to say we use pnpm now, but first double-check whether the repo actually switched away from npm?",
+      "expected_output": "The response should inspect current repository evidence such as lockfiles or package metadata before editing docs.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "这个 flag 我上周还见过，名字像是 ENABLE_EXPERIMENTAL_CACHE。你基于代码确认一下现在还在不在，再说怎么开。",
+      "expected_output": "The response should verify the exact config key or flag rather than assuming memory is current.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Before changing anything, confirm whether the failing test is still failing in the current branch or if that was from an old run.",
+      "expected_output": "The response should prioritize current test output over remembered failure state.",
+      "files": []
+    }
+  ]
+}

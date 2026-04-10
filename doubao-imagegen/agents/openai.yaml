@@ -1,0 +1,4 @@
+interface:
+  display_name: "Doubao ImageGen"
+  short_description: "Generate images from requirements with Doubao"
+  default_prompt: "Use $doubao-imagegen to turn my visual requirements into a final saved PNG."

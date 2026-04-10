@@ -1,0 +1,29 @@
+{
+  "skill_name": "context-governor",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "这个仓库太大了，我现在已经在一堆文件里来回跳了。帮我做上下文治理，压缩但别丢掉接下来修 bug 需要的关键信息。",
+      "expected_output": "The response should reduce the active working set while preserving next-step-critical information.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "We have a long debugging session already. Give me a milestone summary that lets us keep working, not just a generic recap.",
+      "expected_output": "The response should create a boundary summary with objective, completed decisions, open blockers, and next sources to reload.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "上下文太长了，但我还想继续做 auth redirect 这个问题。请把活跃工作集缩到最小。",
+      "expected_output": "The response should restate the current focus and shrink the active set to the files and facts relevant to that issue.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "The session is full of repeated logs and side quests. Keep the main task moving without throwing away the important blockers.",
+      "expected_output": "The response should trim noise, preserve blockers, and define the next active step.",
+      "files": []
+    }
+  ]
+}

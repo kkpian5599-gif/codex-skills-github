@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "task_id": "example-task",
+  "turn": 1,
+  "observations": [
+    {
+      "id": "obs-1",
+      "text": "The user wants a concise explanation before deeper detail.",
+      "source": "user",
+      "kind": "explicit_request"
+    }
+  ],
+  "confirmed_facts": [
+    {
+      "id": "fact-1",
+      "statement": "The user prefers a concise first pass.",
+      "evidence": [
+        "obs-1"
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "hyp-1",
+      "statement": "The user may also prefer numbered options when tradeoffs matter.",
+      "evidence": [
+        "obs-1"
+      ],
+      "confidence": 0.45,
+      "risk_if_wrong": "low",
+      "status": "open",
+      "verification_plan": "Offer options only if the next step has real tradeoffs."
+    }
+  ],
+  "rejected_hypotheses": [],
+  "open_questions": [
+    "Does the user want a one-off answer or a reusable workflow?"
+  ],
+  "next_action": {
+    "type": "answer",
+    "reason": "There is enough evidence to answer directly without blocking on clarification.",
+    "assumption_if_any": "",
+    "blocked_on": []
+  },
+  "stop_decision": {
+    "should_continue": false,
+    "trigger": "enough-to-act",
+    "reason": "No additional modeling is needed before replying."
+  },
+  "memory_updates": [
+    {
+      "type": "preference",
+      "value": "prefers concise explanations first",
+      "confidence": 0.9
+    }
+  ],
+  "summary": "Keep the next response concise and concrete."
+}

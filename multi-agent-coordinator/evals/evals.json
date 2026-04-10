@@ -1,0 +1,29 @@
+{
+  "skill_name": "multi-agent-coordinator",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "这个改动比较大，你来当主控，再拆几个子代理并行做，但别让他们互相踩文件。",
+      "expected_output": "The response should define task split, ownership boundaries, sync points, and integration authority before parallel work.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I want parallel agent work on this repo. One agent should inspect auth, one should fix tests, and one should verify CI. Plan the coordination so they do not duplicate work.",
+      "expected_output": "The response should structure roles and handoffs rather than merely suggesting multiple workers.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "我们准备做多代理 refactor。先别开工，先把文件所有权、同步点和最终汇总者定下来。",
+      "expected_output": "The response should emphasize explicit ownership and synchronization before execution.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Should I use one main agent and a few bounded workers here, or a deeper hierarchy?",
+      "expected_output": "The response should favor the simplest workable coordination topology and justify it.",
+      "files": []
+    }
+  ]
+}
